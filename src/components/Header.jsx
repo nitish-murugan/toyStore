@@ -36,16 +36,16 @@ const Header = () => {
         </Link>
 
         <nav className="main-nav">
-          <Link to="/" className="nav-item">
+          <Link to="/holiday-gifts" className="nav-item">
             <span className="nav-icon">🎄</span> Holiday Gifts
           </Link>
-          <Link to="/" className="nav-item">
+          <Link to="/all-collections" className="nav-item">
             <span className="nav-icon">🎁</span> All Collections
           </Link>
-          <Link to="/" className="nav-item">
+          <Link to="/type-of-toys" className="nav-item">
             <span className="nav-icon">🎲</span> Type of Toys
           </Link>
-          <Link to="/" className="nav-item">
+          <Link to="/shop-by-age" className="nav-item">
             <span className="nav-icon">😊</span> Shop by Age
           </Link>
         </nav>

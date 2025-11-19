@@ -1,0 +1,109 @@
+.holiday-gifts-page {
+  min-height: 100vh;
+  background: #f9fafb;
+}
+
+.holiday-hero {
+  background: linear-gradient(135deg, #DC2626 0%, #991B1B 50%, #166534 100%);
+  padding: 80px 0 60px;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.holiday-hero::before {
+  content: '❄️ ⭐ 🎄 ❄️ ⭐ 🎄 ❄️ ⭐ 🎄 ❄️ ⭐';
+  position: absolute;
+  top: 20px;
+  left: 0;
+  right: 0;
+  font-size: 32px;
+  text-align: center;
+  opacity: 0.3;
+  animation: snowfall 20s linear infinite;
+}
+
+@keyframes snowfall {
+  0% {
+    transform: translateY(-50px);
+  }
+  100% {
+    transform: translateY(100vh);
+  }
+}
+
+.holiday-hero-content {
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.holiday-icon {
+  font-size: 80px;
+  display: block;
+  margin-bottom: 20px;
+  animation: bounce 2s ease-in-out infinite;
+}
+
+.holiday-title {
+  font-size: 56px;
+  font-weight: 900;
+  margin: 0 0 15px 0;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.holiday-description {
+  font-size: 20px;
+  margin: 0 0 30px 0;
+  opacity: 0.95;
+}
+
+.holiday-stats {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.stat-badge {
+  background: rgba(255,255,255,0.95);
+  color: #1f2937;
+  padding: 12px 24px;
+  border-radius: 25px;
+  font-weight: 700;
+  font-size: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.holiday-content {
+  padding: 60px 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-header h2 {
+  font-size: 42px;
+  font-weight: 800;
+  color: #1f2937;
+  margin: 0 0 10px 0;
+}
+
+.section-header p {
+  font-size: 18px;
+  color: #6b7280;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .holiday-title {
+    font-size: 36px;
+  }
+
+  .holiday-stats {
+    flex-direction: column;
+  }
+}
